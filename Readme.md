@@ -1,6 +1,7 @@
 # Assistente de Migração com IA: Projuris X -> Projuris Y
 
 **Autora:** Maria Pilar Aponte
+
 **Contexto:** projeto de simulação feito para o Case Técnico de IA da Starian (vaga de Analista de Serviços Pl, Migração de Sistemas)
 
 > Todos os dados deste projeto são **fictícios**, criados para simulação. Nenhum dado de cliente real foi usado.
