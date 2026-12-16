@@ -1,0 +1,17 @@
+﻿ORIGEM;SUGESTAO;METODO;CONFIANCA;JUSTIFICATIVA;STATUS
+Ambiental;Ambiental;exato;100;igual ao catálogo;aprovado
+CDC;Consumidor;llm;92;Sigla do Código de Defesa do Consumidor;aprovado
+Civel;Cível;rapidfuzz;100;texto semelhante ao catálogo;aprovado
+Consumidor;Consumidor;exato;100;igual ao catálogo;aprovado
+Cível;Cível;exato;100;igual ao catálogo;aprovado
+Cível - Indenizatória;Cível;rapidfuzz;90;texto semelhante ao catálogo;aprovado
+Execução Fiscal;Tributário;llm;90;Execução fiscal cobra dívida tributária;aprovado
+INSS;Previdenciário;llm;88;Ações contra o INSS tratam de benefícios previdenciários;aprovado
+Previdenciário;Previdenciário;exato;100;igual ao catálogo;aprovado
+RT;Trabalhista;llm;75;RT costuma abreviar Reclamação Trabalhista;aprovado
+Reclamação Trab.;Trabalhista;llm;93;Abreviação de Reclamação Trabalhista;aprovado
+Societário;SEM_EQUIVALENTE;llm;85;O catálogo não tem área societária;lacuna
+TRABALHISTA;Trabalhista;rapidfuzz;100;texto semelhante ao catálogo;aprovado
+Trabalhista - Reclamatória;Trabalhista;rapidfuzz;90;texto semelhante ao catálogo;aprovado
+Tributário;Tributário;exato;100;igual ao catálogo;aprovado
+trabalhista reclamatoria;Trabalhista;rapidfuzz;90;texto semelhante ao catálogo;aprovado

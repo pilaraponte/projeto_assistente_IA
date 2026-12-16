@@ -1,0 +1,328 @@
+﻿ID_PROCESSO;NUMERO_PROCESSO;AREA;COMARCA;DATA_DISTRIBUICAO;VALOR_CAUSA;SITUACAO;AREA_PROJURIS_Y;STATUS_DEPARA
+2;8478454-77.2015.8.07.8929;INSS;São Paulo;10/08/2017;225.155,31;Ativo;Previdenciário;aprovado
+3;4661907-19.2018.5.04.1520;Previdenciário;Florianópolis;25/10/2018;180.130,71;Ativo;Previdenciário;aprovado
+4;2094235-48.2016.8.10.5926;Civel;Belo Horizonte;05/01/2021;35.708,02;Ativo;Cível;aprovado
+5;4663623-58.2020.4.12.5821;Civel;Belo Horizonte;06/04/2019;134.221,93;Ativo;Cível;aprovado
+6;7755439-48.2019.8.23.9126;Cível - Indenizatória;Belo Horizonte;31/10/2016;162.817,08;Ativo;Cível;aprovado
+8;9807725-54.2024.5.12.3594;RT;Joinville;18/05/2023;247.264,40;Ativo;Trabalhista;aprovado
+9;7082668-76.2016.5.13.9764;Ambiental;Joinville;19/11/2023;126.455,65;Suspenso;Ambiental;aprovado
+10;9008867-96.2019.8.11.1828;Execução Fiscal;Porto Alegre;24/08/2022;79.920,72;Ativo;Tributário;aprovado
+11;5007072-81.2023.8.07.2505;CDC;São Paulo;05/01/2022;270.150,14;Suspenso;Consumidor;aprovado
+12;5159230-30.2015.4.19.1291;trabalhista reclamatoria;Belo Horizonte;18/01/2024;243.509,24;Ativo;Trabalhista;aprovado
+13;2770370-33.2023.8.14.3471;Civel;Belo Horizonte;01/03/2021;156.546,43;Ativo;Cível;aprovado
+14;0352896-75.2023.4.19.3609;Trabalhista - Reclamatória;Florianópolis;16/10/2018;354.212,63;Ativo;Trabalhista;aprovado
+16;7106470-52.2022.8.02.1613;TRABALHISTA;Porto Alegre;22/12/2018;364.378,58;Ativo;Trabalhista;aprovado
+17;7077999-23.2019.5.08.1236;Ambiental;Joinville;28/07/2016;49.856,46;Suspenso;Ambiental;aprovado
+18;8147706-61.2018.5.02.2698;Previdenciário;Florianópolis;23/07/2019;492.669,11;Ativo;Previdenciário;aprovado
+19;3185957-37.2018.4.19.8884;TRABALHISTA;Belo Horizonte;26/09/2016;157.488,80;Ativo;Trabalhista;aprovado
+22;4449324-16.2020.4.08.6055;Execução Fiscal;São Paulo;03/09/2020;219.654,10;Suspenso;Tributário;aprovado
+23;1737893-17.2019.4.04.9065;RT;Curitiba;10/06/2022;141.596,38;Ativo;Trabalhista;aprovado
+24;8196204-32.2015.4.21.6940;Tributário;Florianópolis;01/09/2020;2.769,30;Ativo;Tributário;aprovado
+25;0162230-14.2016.8.05.8939;TRABALHISTA;Curitiba;16/04/2021;291.672,27;Ativo;Trabalhista;aprovado
+26;0669324-45.2018.8.08.1685;CDC;Joinville;05/12/2023;442.183,22;Arquivado;Consumidor;aprovado
+27;2970445-52.2015.4.24.5443;INSS;Belo Horizonte;21/12/2023;432.167,95;Ativo;Previdenciário;aprovado
+28;3731818-25.2022.5.10.3729;Cível - Indenizatória;Florianópolis;11/04/2020;330.356,56;Arquivado;Cível;aprovado
+30;9673542-24.2019.4.23.7145;Trabalhista - Reclamatória;Joinville;27/04/2019;462.862,01;Suspenso;Trabalhista;aprovado
+31;5539837-79.2020.8.04.4921;Execução Fiscal;Belo Horizonte;14/10/2015;204.788,06;Arquivado;Tributário;aprovado
+32;6361002-86.2017.8.19.4931;Previdenciário;Joinville;16/06/2022;417.028,86;Ativo;Previdenciário;aprovado
+33;3585314-65.2022.8.06.1390;Execução Fiscal;Joinville;17/12/2019;332.263,06;Suspenso;Tributário;aprovado
+34;3340845-18.2015.4.08.7785;trabalhista reclamatoria;Porto Alegre;09/07/2017;207.806,06;Suspenso;Trabalhista;aprovado
+35;0093026-96.2016.5.08.2882;Ambiental;Florianópolis;11/05/2022;279.145,49;Ativo;Ambiental;aprovado
+36;7481188-20.2022.5.09.4051;Tributário;Joinville;22/02/2021;242.813,91;Ativo;Tributário;aprovado
+37;4558623-42.2020.8.03.2268;RT;São Paulo;18/08/2017;192.134,61;Ativo;Trabalhista;aprovado
+38;9103504-59.2021.4.07.6884;Previdenciário;Joinville;17/09/2018;473.084,95;Ativo;Previdenciário;aprovado
+39;6542890-53.2023.8.24.8948;Cível - Indenizatória;Porto Alegre;14/06/2023;110.491,40;Arquivado;Cível;aprovado
+40;2141239-79.2023.4.13.9698;Trabalhista - Reclamatória;Florianópolis;29/03/2020;321.732,07;Ativo;Trabalhista;aprovado
+41;5492066-27.2022.5.11.6212;Tributário;Porto Alegre;02/04/2019;126.883,49;Ativo;Tributário;aprovado
+42;1151225-99.2015.4.08.3267;Trabalhista - Reclamatória;Joinville;16/04/2022;77.038,79;Ativo;Trabalhista;aprovado
+43;4299055-98.2020.4.20.9950;Reclamação Trab.;São Paulo;19/03/2020;482.395,67;Ativo;Trabalhista;aprovado
+44;9933753-88.2018.4.23.4942;Reclamação Trab.;Joinville;08/11/2015;391.535,04;Ativo;Trabalhista;aprovado
+45;8224219-13.2021.5.21.7533;RT;Porto Alegre;22/03/2024;88.892,34;Suspenso;Trabalhista;aprovado
+46;9940074-34.2020.4.27.1420;Tributário;Porto Alegre;05/04/2024;122.687,86;Arquivado;Tributário;aprovado
+48;8234615-57.2015.4.10.3631;Previdenciário;Belo Horizonte;30/03/2022;122.409,28;Suspenso;Previdenciário;aprovado
+49;5144280-32.2018.4.24.3156;Consumidor;Florianópolis;14/01/2018;371.697,65;Ativo;Consumidor;aprovado
+50;3816534-46.2017.5.01.8752;RT;Curitiba;28/04/2018;23.712,33;Ativo;Trabalhista;aprovado
+51;0205779-73.2019.5.16.7217;Consumidor;São Paulo;25/02/2016;482.783,32;Ativo;Consumidor;aprovado
+52;9680808-80.2015.4.05.9222;Execução Fiscal;Florianópolis;31/10/2015;496.965,14;Ativo;Tributário;aprovado
+53;7427625-38.2024.5.10.9317;TRABALHISTA;Joinville;20/01/2020;480.094,28;Ativo;Trabalhista;aprovado
+54;1362099-20.2018.4.18.1230;Cível;Florianópolis;19/12/2017;204.850,27;Suspenso;Cível;aprovado
+55;4743227-89.2022.4.22.3825;Tributário;Belo Horizonte;05/12/2022;295.305,01;Ativo;Tributário;aprovado
+56;2386328-09.2015.4.26.5040;Execução Fiscal;Porto Alegre;24/12/2017;63.052,48;Ativo;Tributário;aprovado
+57;0668752-55.2020.8.09.0424;trabalhista reclamatoria;São Paulo;15/09/2021;480.993,64;Suspenso;Trabalhista;aprovado
+58;0674975-97.2017.5.17.7246;Tributário;São Paulo;18/06/2021;498.475,79;Arquivado;Tributário;aprovado
+60;4234550-41.2016.5.17.0019;Ambiental;Porto Alegre;12/07/2018;28.047,84;Suspenso;Ambiental;aprovado
+61;9214376-16.2019.5.23.7942;Reclamação Trab.;Florianópolis;29/12/2017;486.600,26;Suspenso;Trabalhista;aprovado
+62;6844947-11.2018.4.15.1925;RT;Porto Alegre;12/03/2021;466.393,88;Ativo;Trabalhista;aprovado
+63;9248693-18.2021.4.20.8328;RT;Florianópolis;14/02/2020;138.847,45;Arquivado;Trabalhista;aprovado
+65;6891662-05.2020.8.16.6247;Previdenciário;Belo Horizonte;14/08/2017;396.404,44;Ativo;Previdenciário;aprovado
+66;7387112-12.2023.5.01.2362;INSS;Belo Horizonte;16/02/2016;485.008,44;Ativo;Previdenciário;aprovado
+67;8952696-48.2020.8.23.7995;TRABALHISTA;Joinville;07/09/2018;35.141,95;Ativo;Trabalhista;aprovado
+68;1686231-56.2017.8.10.0475;TRABALHISTA;Curitiba;12/07/2023;398.275,59;Ativo;Trabalhista;aprovado
+69;3020853-21.2017.4.20.6268;Cível - Indenizatória;Porto Alegre;07/05/2021;456.501,68;Ativo;Cível;aprovado
+70;7805654-36.2023.4.03.7238;CDC;Joinville;09/01/2024;150.277,97;Arquivado;Consumidor;aprovado
+71;3979651-48.2024.5.19.4848;Execução Fiscal;Florianópolis;12/03/2016;488.994,30;Arquivado;Tributário;aprovado
+72;3860745-77.2020.4.21.3116;Tributário;Belo Horizonte;18/03/2018;378.033,08;Ativo;Tributário;aprovado
+73;9723634-46.2017.4.10.5353;INSS;São Paulo;17/05/2015;101.196,60;Suspenso;Previdenciário;aprovado
+74;8084065-37.2020.4.15.1234;RT;São Paulo;31/03/2024;430.210,16;Arquivado;Trabalhista;aprovado
+75;2073474-58.2020.8.24.4296;Previdenciário;Belo Horizonte;06/01/2021;470.205,65;Ativo;Previdenciário;aprovado
+76;1060605-81.2022.8.10.6690;Reclamação Trab.;São Paulo;06/04/2022;23.628,06;Ativo;Trabalhista;aprovado
+77;7610879-47.2023.5.19.2532;INSS;Belo Horizonte;11/05/2019;50.411,80;Arquivado;Previdenciário;aprovado
+78;3961312-46.2016.8.12.8921;CDC;Florianópolis;27/12/2019;199.671,68;Ativo;Consumidor;aprovado
+79;5595355-31.2017.8.07.1125;Civel;Joinville;27/07/2015;108.759,72;Ativo;Cível;aprovado
+81;2923366-33.2015.4.24.6898;Reclamação Trab.;Belo Horizonte;06/03/2015;32.715,46;Arquivado;Trabalhista;aprovado
+82;0727544-93.2023.5.15.0511;TRABALHISTA;Porto Alegre;24/11/2021;423.801,97;Arquivado;Trabalhista;aprovado
+83;2488628-08.2017.5.20.9591;Consumidor;Porto Alegre;12/08/2018;497.319,25;Suspenso;Consumidor;aprovado
+84;7575834-29.2021.5.27.7431;Previdenciário;Porto Alegre;28/10/2019;365.076,64;Ativo;Previdenciário;aprovado
+85;1530497-10.2016.5.04.6106;RT;Joinville;02/10/2015;30.930,51;Suspenso;Trabalhista;aprovado
+86;7095702-92.2015.5.20.5120;CDC;Florianópolis;18/06/2022;289.381,34;Ativo;Consumidor;aprovado
+90;4582979-27.2023.4.12.7044;Reclamação Trab.;Curitiba;24/08/2019;339.430,73;Suspenso;Trabalhista;aprovado
+91;3429650-38.2018.4.25.4187;Execução Fiscal;Curitiba;01/02/2015;60.872,19;Arquivado;Tributário;aprovado
+92;3860617-64.2023.8.26.5803;trabalhista reclamatoria;Porto Alegre;21/12/2020;431.020,42;Ativo;Trabalhista;aprovado
+93;6785090-90.2021.5.04.6637;Trabalhista - Reclamatória;Curitiba;06/06/2021;86.764,72;Suspenso;Trabalhista;aprovado
+95;5861544-44.2017.4.04.2400;Tributário;São Paulo;15/09/2023;87.576,01;Ativo;Tributário;aprovado
+97;8511700-09.2019.5.15.0617;TRABALHISTA;Curitiba;12/12/2018;416.016,62;Ativo;Trabalhista;aprovado
+98;9736311-70.2015.5.26.9367;Civel;Curitiba;10/03/2020;302.897,91;Suspenso;Cível;aprovado
+99;5761929-91.2016.8.21.2828;TRABALHISTA;São Paulo;04/02/2024;354.103,23;Arquivado;Trabalhista;aprovado
+100;6499771-52.2020.8.20.0858;Consumidor;Florianópolis;04/03/2018;165.515,69;Suspenso;Consumidor;aprovado
+101;2372774-44.2019.8.23.6422;RT;Joinville;14/07/2021;354.708,17;Ativo;Trabalhista;aprovado
+102;7103580-65.2020.4.12.5061;Cível;São Paulo;31/03/2022;171.524,44;Arquivado;Cível;aprovado
+103;1696860-64.2023.8.17.0619;Consumidor;Joinville;26/04/2018;66.393,47;Arquivado;Consumidor;aprovado
+104;7342941-05.2021.5.22.3892;Ambiental;Joinville;01/02/2023;143.179,04;Arquivado;Ambiental;aprovado
+105;6171347-86.2024.5.15.4617;Previdenciário;Joinville;05/03/2017;264.202,43;Ativo;Previdenciário;aprovado
+106;8062973-47.2023.4.23.8453;Reclamação Trab.;Curitiba;11/03/2022;42.853,69;Ativo;Trabalhista;aprovado
+107;7568671-44.2015.5.02.6496;CDC;São Paulo;28/06/2017;193.696,89;Ativo;Consumidor;aprovado
+109;2508522-70.2024.8.14.1822;Execução Fiscal;São Paulo;02/06/2017;151.274,45;Ativo;Tributário;aprovado
+110;8646569-73.2018.8.05.4773;INSS;Florianópolis;01/02/2022;307.789,98;Ativo;Previdenciário;aprovado
+111;6049927-08.2023.8.17.8317;Trabalhista - Reclamatória;Porto Alegre;14/11/2020;436.792,39;Ativo;Trabalhista;aprovado
+112;4045421-93.2016.8.24.5448;RT;Florianópolis;13/11/2018;176.797,22;Ativo;Trabalhista;aprovado
+113;8028420-80.2017.4.03.7499;TRABALHISTA;Curitiba;19/10/2022;101.593,91;Ativo;Trabalhista;aprovado
+114;0614394-96.2018.5.12.0784;Consumidor;Curitiba;03/11/2017;63.113,03;Ativo;Consumidor;aprovado
+115;8324908-88.2022.5.26.8508;Tributário;Florianópolis;04/02/2017;363.813,58;Ativo;Tributário;aprovado
+116;1721307-10.2020.8.10.5022;Ambiental;Joinville;08/08/2018;359.113,79;Ativo;Ambiental;aprovado
+117;7297090-35.2015.4.22.6656;CDC;Joinville;23/11/2021;400.746,89;Ativo;Consumidor;aprovado
+118;2117788-08.2018.8.12.5934;Previdenciário;Joinville;23/05/2015;17.160,28;Ativo;Previdenciário;aprovado
+119;6156398-50.2020.8.09.4090;Reclamação Trab.;Florianópolis;08/12/2020;368.101,75;Arquivado;Trabalhista;aprovado
+120;7487220-27.2024.5.23.8048;Civel;Florianópolis;23/11/2022;68.728,48;Ativo;Cível;aprovado
+121;1089496-70.2023.5.10.2581;Cível;Curitiba;16/12/2022;254.869,12;Ativo;Cível;aprovado
+122;6054838-70.2024.5.15.9039;RT;Joinville;18/04/2015;442.238,98;Ativo;Trabalhista;aprovado
+123;5318841-82.2016.5.15.8477;CDC;São Paulo;28/05/2016;439.102,12;Suspenso;Consumidor;aprovado
+124;0929673-15.2023.4.10.2698;Cível;Curitiba;21/08/2020;467.434,18;Ativo;Cível;aprovado
+125;5080553-78.2023.4.17.2763;RT;São Paulo;27/05/2016;329.707,70;Suspenso;Trabalhista;aprovado
+127;7375356-53.2022.5.07.5574;RT;Curitiba;09/10/2016;430.881,05;Ativo;Trabalhista;aprovado
+128;4055688-59.2016.5.15.4062;RT;Florianópolis;31/07/2018;26.252,04;Arquivado;Trabalhista;aprovado
+130;0847927-36.2022.8.27.7711;Execução Fiscal;Joinville;19/07/2015;5.080,53;Ativo;Tributário;aprovado
+131;6720644-06.2024.8.07.5940;Execução Fiscal;Florianópolis;05/07/2015;193.788,06;Arquivado;Tributário;aprovado
+133;7948107-66.2022.4.20.8447;RT;Curitiba;07/01/2024;465.753,00;Ativo;Trabalhista;aprovado
+134;9444301-38.2022.4.12.5428;Reclamação Trab.;Porto Alegre;12/12/2022;292.267,37;Ativo;Trabalhista;aprovado
+135;8060593-21.2023.8.24.6230;RT;Belo Horizonte;18/07/2021;121.856,08;Suspenso;Trabalhista;aprovado
+136;5262886-53.2017.5.23.3341;INSS;Joinville;12/12/2019;387.711,18;Arquivado;Previdenciário;aprovado
+137;3478616-71.2020.8.16.8610;Previdenciário;Curitiba;25/10/2020;478.386,06;Arquivado;Previdenciário;aprovado
+138;8123194-24.2018.5.18.4891;Cível - Indenizatória;Curitiba;03/11/2021;385.815,96;Ativo;Cível;aprovado
+139;2044708-73.2023.5.13.5655;RT;Curitiba;24/03/2018;21.991,18;Ativo;Trabalhista;aprovado
+140;3390138-68.2019.8.23.4451;RT;Florianópolis;26/05/2017;308.222,84;Suspenso;Trabalhista;aprovado
+141;3906349-06.2016.5.11.7740;Reclamação Trab.;Belo Horizonte;26/02/2022;385.612,26;Ativo;Trabalhista;aprovado
+142;3346315-96.2019.5.10.0970;trabalhista reclamatoria;Belo Horizonte;09/05/2020;287.492,54;Suspenso;Trabalhista;aprovado
+144;3234838-14.2020.4.24.7519;Tributário;Belo Horizonte;22/01/2018;93.913,34;Ativo;Tributário;aprovado
+146;9772069-92.2024.4.09.5891;Cível - Indenizatória;Florianópolis;21/05/2018;334.225,27;Arquivado;Cível;aprovado
+148;7495187-67.2020.4.19.1839;TRABALHISTA;Joinville;22/11/2020;451.541,19;Ativo;Trabalhista;aprovado
+149;7412854-14.2018.8.19.8009;trabalhista reclamatoria;Joinville;01/11/2020;223.295,86;Ativo;Trabalhista;aprovado
+150;5170227-92.2015.5.09.0050;Civel;Joinville;18/07/2022;37.441,73;Arquivado;Cível;aprovado
+151;7920040-04.2019.5.06.2219;INSS;Curitiba;10/10/2015;496.435,44;Arquivado;Previdenciário;aprovado
+152;5834610-15.2017.8.13.8665;RT;Belo Horizonte;30/04/2022;489.383,46;Ativo;Trabalhista;aprovado
+153;3853123-31.2022.5.05.4517;Civel;Belo Horizonte;26/03/2024;382.979,47;Ativo;Cível;aprovado
+154;1692765-76.2015.5.20.0798;Cível - Indenizatória;Belo Horizonte;03/10/2015;23.074,13;Arquivado;Cível;aprovado
+155;4853035-29.2024.5.19.9797;Consumidor;São Paulo;25/08/2020;151.580,45;Ativo;Consumidor;aprovado
+157;6315953-23.2023.5.08.3693;Execução Fiscal;Belo Horizonte;13/05/2018;73.031,52;Arquivado;Tributário;aprovado
+158;3411424-42.2016.5.12.1515;Civel;Florianópolis;10/11/2017;134.962,33;Suspenso;Cível;aprovado
+159;3504577-42.2019.4.07.3114;Reclamação Trab.;Belo Horizonte;17/05/2020;499.786,43;Arquivado;Trabalhista;aprovado
+160;5395804-99.2019.5.15.8744;CDC;Curitiba;11/03/2021;131.519,25;Suspenso;Consumidor;aprovado
+161;5249960-52.2015.8.08.2391;Trabalhista - Reclamatória;Curitiba;27/02/2019;277.102,47;Suspenso;Trabalhista;aprovado
+162;6372653-72.2018.5.18.5531;Tributário;Porto Alegre;31/07/2017;483.287,63;Arquivado;Tributário;aprovado
+165;4809835-02.2023.8.22.7055;Cível;Florianópolis;03/01/2021;459.106,37;Suspenso;Cível;aprovado
+166;5946534-34.2021.4.12.6653;Ambiental;Joinville;22/02/2024;122.360,74;Ativo;Ambiental;aprovado
+167;6799441-48.2021.8.16.0920;Trabalhista - Reclamatória;Belo Horizonte;18/01/2016;86.520,40;Arquivado;Trabalhista;aprovado
+168;3546989-88.2024.5.09.0763;trabalhista reclamatoria;Belo Horizonte;30/07/2017;462.866,82;Suspenso;Trabalhista;aprovado
+169;3475536-75.2017.8.27.6526;trabalhista reclamatoria;Curitiba;06/03/2015;82.062,68;Ativo;Trabalhista;aprovado
+170;1315798-64.2020.4.04.7162;Cível - Indenizatória;Florianópolis;12/11/2023;170.955,78;Suspenso;Cível;aprovado
+172;6375341-91.2017.8.13.5189;CDC;Florianópolis;23/09/2016;46.668,69;Ativo;Consumidor;aprovado
+173;7530347-71.2023.8.14.1693;Trabalhista - Reclamatória;Florianópolis;01/11/2019;177.603,23;Ativo;Trabalhista;aprovado
+174;1421022-92.2023.4.19.8538;Cível;Belo Horizonte;08/05/2019;190.985,28;Ativo;Cível;aprovado
+175;4629871-53.2019.5.26.1261;CDC;Curitiba;16/11/2019;472.166,93;Arquivado;Consumidor;aprovado
+176;5111313-00.2021.5.27.6225;Consumidor;Porto Alegre;08/07/2016;168.033,38;Suspenso;Consumidor;aprovado
+177;6681351-40.2019.8.23.8045;Cível - Indenizatória;Curitiba;28/12/2016;188.651,60;Arquivado;Cível;aprovado
+178;9229132-03.2022.8.07.7184;Execução Fiscal;Belo Horizonte;24/08/2022;35.510,18;Arquivado;Tributário;aprovado
+179;4239295-84.2017.8.14.6177;trabalhista reclamatoria;Porto Alegre;18/09/2017;495.359,61;Arquivado;Trabalhista;aprovado
+181;7768911-98.2024.8.17.2470;CDC;Florianópolis;22/05/2019;241.902,77;Ativo;Consumidor;aprovado
+182;5232651-43.2022.4.17.7913;CDC;Porto Alegre;27/11/2018;49.713,89;Arquivado;Consumidor;aprovado
+183;1834801-86.2017.8.08.8455;Cível;Joinville;08/04/2022;80.907,72;Suspenso;Cível;aprovado
+184;7250013-50.2015.8.20.3233;Ambiental;Joinville;02/02/2017;215.346,87;Ativo;Ambiental;aprovado
+185;1707116-68.2017.5.11.3229;Ambiental;Florianópolis;22/06/2021;131.914,34;Arquivado;Ambiental;aprovado
+186;1916496-44.2020.5.20.2827;Execução Fiscal;Joinville;01/08/2021;295.494,01;Ativo;Tributário;aprovado
+187;6263036-88.2017.8.13.6853;RT;Joinville;19/01/2017;192.471,27;Ativo;Trabalhista;aprovado
+188;4845843-17.2017.5.27.7390;TRABALHISTA;Curitiba;28/06/2020;475.969,13;Arquivado;Trabalhista;aprovado
+189;7446596-62.2017.4.19.0506;Cível - Indenizatória;Curitiba;30/08/2019;17.314,85;Ativo;Cível;aprovado
+190;8569902-14.2024.4.09.8899;CDC;Joinville;01/03/2021;411.482,85;Ativo;Consumidor;aprovado
+191;4152891-38.2015.5.09.5712;trabalhista reclamatoria;Porto Alegre;03/04/2023;432.779,94;Ativo;Trabalhista;aprovado
+192;7183451-21.2024.4.26.3386;Civel;Florianópolis;21/12/2022;285.467,10;Suspenso;Cível;aprovado
+193;9608908-34.2023.8.27.1561;RT;Porto Alegre;31/03/2018;459.465,59;Ativo;Trabalhista;aprovado
+196;7208215-27.2022.5.11.4647;Consumidor;Joinville;11/06/2017;289.388,89;Suspenso;Consumidor;aprovado
+197;7710502-02.2016.4.15.7480;Trabalhista - Reclamatória;Porto Alegre;08/01/2022;101.956,78;Ativo;Trabalhista;aprovado
+199;7466983-01.2015.8.11.1976;INSS;Belo Horizonte;28/10/2020;66.955,40;Ativo;Previdenciário;aprovado
+200;5257165-47.2019.4.13.2182;RT;Florianópolis;27/02/2016;265.723,63;Ativo;Trabalhista;aprovado
+201;3574477-80.2017.5.20.7249;Civel;Florianópolis;07/02/2023;448.399,88;Ativo;Cível;aprovado
+202;4646746-82.2016.4.18.9847;Execução Fiscal;Belo Horizonte;11/10/2017;14.385,38;Ativo;Tributário;aprovado
+205;6676912-64.2019.8.23.8210;INSS;Porto Alegre;07/11/2023;351.203,51;Ativo;Previdenciário;aprovado
+206;1325761-65.2018.4.18.5354;Previdenciário;Joinville;23/06/2018;317.512,83;Ativo;Previdenciário;aprovado
+208;8328426-44.2023.8.26.4248;Cível;Curitiba;02/11/2016;64.338,37;Ativo;Cível;aprovado
+210;1726457-73.2016.4.24.8337;Trabalhista - Reclamatória;Florianópolis;10/11/2017;429.485,82;Ativo;Trabalhista;aprovado
+211;9275531-91.2021.4.11.4068;INSS;Belo Horizonte;25/05/2015;160.647,63;Ativo;Previdenciário;aprovado
+212;3744423-66.2015.5.03.7621;Execução Fiscal;Curitiba;04/01/2017;164.323,16;Suspenso;Tributário;aprovado
+214;6312844-94.2019.4.07.8681;Cível - Indenizatória;Porto Alegre;06/07/2023;246.522,41;Ativo;Cível;aprovado
+215;0736524-29.2023.5.23.6103;Ambiental;Belo Horizonte;17/01/2016;43.366,31;Ativo;Ambiental;aprovado
+216;4893511-33.2020.5.23.5346;Consumidor;Porto Alegre;27/08/2017;136.705,98;Ativo;Consumidor;aprovado
+217;1772642-21.2022.5.11.6661;Reclamação Trab.;Joinville;28/09/2016;179.785,44;Ativo;Trabalhista;aprovado
+218;5103880-90.2024.4.07.5371;RT;Florianópolis;21/01/2024;355.867,54;Ativo;Trabalhista;aprovado
+219;2917016-03.2021.5.18.9014;Cível - Indenizatória;Florianópolis;01/12/2017;231.559,58;Ativo;Cível;aprovado
+220;6720647-47.2016.8.19.4241;trabalhista reclamatoria;Florianópolis;22/03/2017;498.583,55;Ativo;Trabalhista;aprovado
+222;7482830-19.2015.8.20.4027;Execução Fiscal;Porto Alegre;20/02/2018;206.584,11;Suspenso;Tributário;aprovado
+223;7033593-25.2023.4.21.8908;Trabalhista - Reclamatória;Porto Alegre;16/07/2016;391.175,97;Ativo;Trabalhista;aprovado
+224;0437264-40.2024.4.01.4603;TRABALHISTA;Porto Alegre;06/01/2017;265.186,71;Suspenso;Trabalhista;aprovado
+225;4045872-34.2023.8.02.3595;Previdenciário;Curitiba;14/05/2022;467.667,81;Ativo;Previdenciário;aprovado
+228;1860938-67.2020.4.12.6482;Reclamação Trab.;Curitiba;07/09/2023;151.580,81;Ativo;Trabalhista;aprovado
+229;9428414-88.2024.5.08.9650;Cível;Porto Alegre;14/12/2016;154.104,79;Ativo;Cível;aprovado
+230;9520780-04.2017.8.11.3620;Reclamação Trab.;Porto Alegre;24/08/2023;71.181,04;Ativo;Trabalhista;aprovado
+232;9160762-48.2016.5.26.9471;Cível - Indenizatória;São Paulo;09/12/2018;226.192,42;Ativo;Cível;aprovado
+236;6668395-60.2022.8.09.1494;Previdenciário;São Paulo;20/10/2023;186.139,24;Arquivado;Previdenciário;aprovado
+237;3795715-34.2024.4.05.1585;trabalhista reclamatoria;Belo Horizonte;14/12/2017;172.551,90;Suspenso;Trabalhista;aprovado
+238;8767475-53.2023.8.16.9384;Cível - Indenizatória;Porto Alegre;05/05/2019;150.127,20;Arquivado;Cível;aprovado
+239;7533636-22.2017.4.26.3158;RT;Florianópolis;07/05/2016;212.264,07;Arquivado;Trabalhista;aprovado
+240;1124274-11.2021.8.13.9045;Consumidor;Curitiba;02/08/2018;260.324,40;Ativo;Consumidor;aprovado
+241;9863897-74.2016.4.19.1655;Execução Fiscal;Joinville;09/05/2021;440.187,76;Arquivado;Tributário;aprovado
+242;6760781-18.2024.8.22.6582;TRABALHISTA;Porto Alegre;02/02/2018;444.897,53;Ativo;Trabalhista;aprovado
+245;8502613-51.2017.8.19.0475;Cível;São Paulo;16/12/2022;437.715,10;Ativo;Cível;aprovado
+246;6046090-90.2018.5.12.7606;Previdenciário;Belo Horizonte;27/07/2015;461.613,71;Ativo;Previdenciário;aprovado
+247;9249844-44.2020.4.27.4238;trabalhista reclamatoria;Curitiba;31/07/2021;14.697,79;Ativo;Trabalhista;aprovado
+249;4620085-54.2021.5.15.4129;Civel;Porto Alegre;29/12/2022;151.770,40;Suspenso;Cível;aprovado
+251;4031599-07.2024.5.22.5237;RT;Belo Horizonte;19/10/2020;13.702,18;Arquivado;Trabalhista;aprovado
+253;2146546-94.2019.8.26.9160;Cível;Belo Horizonte;12/04/2020;449.895,99;Ativo;Cível;aprovado
+254;5558579-47.2019.8.10.7599;Reclamação Trab.;Porto Alegre;19/09/2019;27.784,80;Suspenso;Trabalhista;aprovado
+255;2010177-87.2021.8.10.6769;TRABALHISTA;São Paulo;11/08/2020;69.545,26;Ativo;Trabalhista;aprovado
+256;1355791-62.2020.8.06.5135;TRABALHISTA;Florianópolis;26/09/2023;226.574,56;Ativo;Trabalhista;aprovado
+258;5405839-96.2023.4.01.0068;Cível - Indenizatória;São Paulo;27/02/2015;347.068,85;Ativo;Cível;aprovado
+259;1095334-05.2019.5.15.8525;Consumidor;Porto Alegre;15/11/2016;444.099,05;Ativo;Consumidor;aprovado
+260;3832222-28.2017.4.24.0360;Cível;Florianópolis;20/03/2015;183.929,13;Ativo;Cível;aprovado
+261;1813842-83.2015.4.23.1898;INSS;Porto Alegre;04/06/2022;190.746,63;Suspenso;Previdenciário;aprovado
+262;7061051-84.2016.8.17.4424;RT;Porto Alegre;18/05/2018;415.495,71;Ativo;Trabalhista;aprovado
+263;1782809-63.2018.8.07.4309;Civel;Curitiba;20/10/2023;352.014,94;Ativo;Cível;aprovado
+265;4966428-33.2022.4.04.2863;TRABALHISTA;Curitiba;14/02/2020;180.747,12;Ativo;Trabalhista;aprovado
+266;2321873-84.2017.5.12.7172;Tributário;Belo Horizonte;09/02/2015;47.382,71;Ativo;Tributário;aprovado
+267;8023619-53.2017.4.05.0961;Cível;Florianópolis;26/09/2022;208.597,83;Suspenso;Cível;aprovado
+271;3942645-10.2022.5.26.9389;Ambiental;Florianópolis;10/07/2019;428.438,02;Arquivado;Ambiental;aprovado
+272;0601160-71.2023.4.27.1490;Execução Fiscal;Joinville;16/08/2019;281.603,95;Arquivado;Tributário;aprovado
+273;7937865-91.2020.8.15.1869;Reclamação Trab.;Belo Horizonte;13/04/2021;111.651,81;Ativo;Trabalhista;aprovado
+274;2754070-63.2017.8.24.6705;Reclamação Trab.;Curitiba;07/07/2015;305.815,03;Ativo;Trabalhista;aprovado
+275;6953658-05.2024.4.25.7382;Ambiental;Belo Horizonte;17/03/2016;295.068,77;Suspenso;Ambiental;aprovado
+276;8102253-65.2017.8.19.2846;RT;Florianópolis;24/07/2021;194.315,38;Suspenso;Trabalhista;aprovado
+277;6675150-43.2019.5.26.2186;RT;Porto Alegre;25/01/2018;301.659,70;Suspenso;Trabalhista;aprovado
+278;4875114-87.2020.8.05.2914;Consumidor;Belo Horizonte;31/12/2021;58.587,22;Ativo;Consumidor;aprovado
+279;1786278-03.2021.4.02.0928;Civel;Curitiba;11/11/2020;375.342,32;Ativo;Cível;aprovado
+280;9079361-04.2020.5.04.9206;Cível - Indenizatória;Belo Horizonte;15/04/2017;323.912,60;Arquivado;Cível;aprovado
+281;5245463-70.2015.4.24.4118;Civel;Joinville;03/09/2019;434.556,13;Arquivado;Cível;aprovado
+282;7529864-22.2016.4.06.8419;Reclamação Trab.;Porto Alegre;19/04/2018;21.276,48;Ativo;Trabalhista;aprovado
+283;5545923-59.2017.4.05.5286;TRABALHISTA;Belo Horizonte;24/01/2015;308.188,73;Ativo;Trabalhista;aprovado
+284;8734324-08.2023.4.14.8898;Previdenciário;Florianópolis;23/01/2017;175.352,07;Ativo;Previdenciário;aprovado
+285;0147701-14.2020.5.08.3995;TRABALHISTA;Belo Horizonte;18/04/2021;442.944,42;Arquivado;Trabalhista;aprovado
+286;4745083-03.2023.5.17.8336;Ambiental;Porto Alegre;21/01/2021;22.881,98;Ativo;Ambiental;aprovado
+287;9025719-68.2015.8.03.3454;Civel;Belo Horizonte;03/09/2023;212.680,52;Ativo;Cível;aprovado
+289;7568632-80.2021.5.11.0277;Previdenciário;Belo Horizonte;09/05/2019;60.034,58;Ativo;Previdenciário;aprovado
+290;1217848-45.2023.4.10.4938;trabalhista reclamatoria;Curitiba;10/11/2022;382.871,85;Arquivado;Trabalhista;aprovado
+291;3688734-17.2021.8.10.2361;Execução Fiscal;Belo Horizonte;25/12/2020;443.602,08;Ativo;Tributário;aprovado
+292;0700837-00.2024.8.13.8801;trabalhista reclamatoria;Curitiba;19/05/2016;105.816,39;Ativo;Trabalhista;aprovado
+294;9740778-62.2020.5.05.3843;Reclamação Trab.;Curitiba;19/03/2017;310.138,37;Ativo;Trabalhista;aprovado
+295;9510364-46.2020.5.06.0080;Consumidor;São Paulo;05/05/2021;393.044,40;Arquivado;Consumidor;aprovado
+296;6018685-99.2019.5.18.1784;Cível;Belo Horizonte;30/12/2019;303.707,21;Ativo;Cível;aprovado
+297;1282825-93.2016.4.17.0512;Previdenciário;Joinville;14/12/2017;107.167,58;Ativo;Previdenciário;aprovado
+298;9891859-93.2019.4.15.8211;trabalhista reclamatoria;Porto Alegre;03/07/2017;182.568,91;Ativo;Trabalhista;aprovado
+300;6060792-49.2022.5.02.0654;Consumidor;Florianópolis;22/10/2020;352.164,39;Suspenso;Consumidor;aprovado
+301;6350486-46.2024.8.27.1276;Tributário;Porto Alegre;23/03/2019;486.364,38;Ativo;Tributário;aprovado
+302;2331501-56.2017.4.03.8431;Tributário;São Paulo;17/08/2020;75.969,96;Ativo;Tributário;aprovado
+304;8600719-05.2024.4.02.2726;Tributário;São Paulo;05/07/2016;258.803,71;Arquivado;Tributário;aprovado
+305;3633834-57.2024.5.16.2795;Cível - Indenizatória;Porto Alegre;18/12/2015;300.818,52;Suspenso;Cível;aprovado
+306;5749069-58.2024.8.03.3766;Previdenciário;Porto Alegre;17/11/2016;66.974,39;Ativo;Previdenciário;aprovado
+307;0654924-68.2023.4.03.7902;RT;Joinville;23/11/2021;270.103,71;Ativo;Trabalhista;aprovado
+309;3900918-10.2019.8.18.6696;Tributário;São Paulo;03/08/2023;3.729,26;Ativo;Tributário;aprovado
+310;3446353-88.2020.5.12.1747;RT;Porto Alegre;17/03/2019;326.136,39;Ativo;Trabalhista;aprovado
+312;2316405-84.2016.8.08.7318;Cível;Florianópolis;02/04/2023;108.014,61;Arquivado;Cível;aprovado
+315;2843451-86.2015.5.08.0005;Cível;Florianópolis;24/11/2021;498.411,75;Arquivado;Cível;aprovado
+316;1151205-11.2023.5.24.9161;CDC;Curitiba;07/04/2023;481.680,54;Ativo;Consumidor;aprovado
+317;0078038-33.2017.5.17.1745;trabalhista reclamatoria;Joinville;12/06/2021;147.831,66;Ativo;Trabalhista;aprovado
+319;5297082-52.2020.8.18.0160;Tributário;São Paulo;22/12/2023;144.357,50;Arquivado;Tributário;aprovado
+321;5973148-19.2016.4.03.8072;Trabalhista - Reclamatória;Joinville;19/10/2017;479.038,55;Arquivado;Trabalhista;aprovado
+322;8575399-35.2021.4.25.9449;RT;Florianópolis;28/07/2023;263.341,99;Arquivado;Trabalhista;aprovado
+323;2932663-58.2016.8.17.7538;Consumidor;Belo Horizonte;01/06/2019;5.200,88;Ativo;Consumidor;aprovado
+325;6720828-35.2022.4.19.2149;Cível - Indenizatória;Florianópolis;04/02/2019;360.686,91;Ativo;Cível;aprovado
+326;0163448-22.2021.5.05.8471;Consumidor;Porto Alegre;21/04/2020;150.717,06;Suspenso;Consumidor;aprovado
+327;2740422-07.2018.5.16.1578;Ambiental;Belo Horizonte;29/09/2022;167.993,61;Ativo;Ambiental;aprovado
+328;3337963-73.2024.8.21.8822;Cível;Curitiba;09/12/2018;178.199,41;Suspenso;Cível;aprovado
+329;2430151-21.2020.5.21.9366;Previdenciário;Florianópolis;14/03/2020;40.476,85;Ativo;Previdenciário;aprovado
+330;6634639-34.2022.5.24.9617;Ambiental;Porto Alegre;15/10/2021;84.491,74;Ativo;Ambiental;aprovado
+331;1343263-26.2017.5.04.1566;trabalhista reclamatoria;Porto Alegre;05/05/2023;274.668,44;Ativo;Trabalhista;aprovado
+332;2605071-10.2021.5.08.4054;Execução Fiscal;Porto Alegre;06/12/2021;313.613,86;Ativo;Tributário;aprovado
+333;5986802-41.2022.5.18.4464;Ambiental;São Paulo;10/06/2022;484.801,59;Suspenso;Ambiental;aprovado
+335;8977469-01.2022.5.10.0150;INSS;Curitiba;05/04/2020;298.904,87;Ativo;Previdenciário;aprovado
+336;4192561-20.2021.5.08.4309;trabalhista reclamatoria;Porto Alegre;05/06/2019;313.036,18;Suspenso;Trabalhista;aprovado
+337;3060284-17.2019.4.21.7461;Ambiental;Curitiba;08/10/2015;350.535,83;Arquivado;Ambiental;aprovado
+338;0371294-23.2016.5.09.2049;Ambiental;Belo Horizonte;31/12/2020;5.093,84;Ativo;Ambiental;aprovado
+340;6401806-01.2016.8.08.6305;Ambiental;São Paulo;21/10/2017;369.071,89;Ativo;Ambiental;aprovado
+341;6528399-87.2019.5.06.0692;Reclamação Trab.;Curitiba;20/04/2020;241.133,57;Ativo;Trabalhista;aprovado
+344;8184645-29.2020.8.26.5691;Ambiental;Belo Horizonte;30/05/2016;97.289,68;Arquivado;Ambiental;aprovado
+345;7340032-71.2019.8.23.8030;Civel;Joinville;10/06/2020;94.126,74;Ativo;Cível;aprovado
+346;4960564-33.2023.5.15.0012;Previdenciário;Belo Horizonte;15/01/2020;93.581,61;Ativo;Previdenciário;aprovado
+347;9042189-49.2018.8.22.8152;RT;Joinville;20/05/2022;142.281,41;Arquivado;Trabalhista;aprovado
+348;2177250-22.2015.4.04.7953;Civel;Florianópolis;29/06/2015;16.876,76;Arquivado;Cível;aprovado
+349;3502044-83.2022.4.15.0995;CDC;Joinville;23/02/2015;371.995,24;Arquivado;Consumidor;aprovado
+350;0682046-93.2016.5.03.3538;Reclamação Trab.;Florianópolis;06/12/2020;362.860,79;Suspenso;Trabalhista;aprovado
+351;3001408-71.2023.5.24.1729;CDC;Belo Horizonte;23/05/2021;229.901,58;Arquivado;Consumidor;aprovado
+352;5662526-84.2017.8.20.7259;CDC;Curitiba;29/08/2020;275.490,59;Ativo;Consumidor;aprovado
+353;4038654-72.2023.4.13.9016;Tributário;Curitiba;28/10/2021;480.864,24;Arquivado;Tributário;aprovado
+356;5447428-61.2017.5.27.9441;Reclamação Trab.;Joinville;11/02/2023;321.485,06;Ativo;Trabalhista;aprovado
+358;8428900-89.2018.4.02.6437;Ambiental;Joinville;31/08/2018;288.052,17;Ativo;Ambiental;aprovado
+359;7983516-73.2015.8.13.4302;trabalhista reclamatoria;Porto Alegre;05/12/2015;251.409,73;Ativo;Trabalhista;aprovado
+360;9585338-25.2023.8.24.8590;Cível - Indenizatória;São Paulo;25/04/2022;36.750,35;Arquivado;Cível;aprovado
+361;6128174-44.2018.5.12.9731;Trabalhista - Reclamatória;Curitiba;01/10/2019;85.458,38;Ativo;Trabalhista;aprovado
+362;3917305-25.2020.4.25.1406;Reclamação Trab.;Belo Horizonte;05/03/2024;28.214,47;Suspenso;Trabalhista;aprovado
+363;7550780-60.2015.5.07.8815;Civel;São Paulo;03/06/2018;273.665,68;Ativo;Cível;aprovado
+364;9781199-84.2023.4.09.2791;TRABALHISTA;Curitiba;23/03/2019;101.147,33;Suspenso;Trabalhista;aprovado
+365;4551832-84.2020.4.01.4793;Previdenciário;São Paulo;28/05/2022;489.916,63;Suspenso;Previdenciário;aprovado
+366;8918107-11.2017.4.17.7504;Trabalhista - Reclamatória;Florianópolis;11/09/2021;124.448,68;Suspenso;Trabalhista;aprovado
+367;5904121-45.2019.4.17.4520;TRABALHISTA;Belo Horizonte;03/09/2022;129.582,00;Arquivado;Trabalhista;aprovado
+368;2545240-43.2021.8.05.1439;Previdenciário;Joinville;12/07/2017;480.342,24;Suspenso;Previdenciário;aprovado
+369;2562705-54.2019.8.11.7360;RT;São Paulo;04/06/2021;326.583,85;Suspenso;Trabalhista;aprovado
+370;8787997-17.2021.4.21.9255;Cível;Curitiba;21/09/2022;34.839,21;Suspenso;Cível;aprovado
+371;0494648-97.2020.5.14.4971;Ambiental;Belo Horizonte;19/08/2016;466.950,49;Ativo;Ambiental;aprovado
+372;0439533-97.2024.8.09.9923;Cível - Indenizatória;Joinville;26/01/2017;116.859,08;Ativo;Cível;aprovado
+373;6500504-62.2022.4.06.3167;Cível - Indenizatória;Florianópolis;23/01/2017;204.885,99;Ativo;Cível;aprovado
+374;7369982-78.2022.8.11.7497;Cível - Indenizatória;Porto Alegre;26/12/2016;203.028,52;Ativo;Cível;aprovado
+375;1834023-57.2022.4.08.8499;Previdenciário;Belo Horizonte;02/11/2020;20.586,56;Arquivado;Previdenciário;aprovado
+376;6678001-38.2019.5.06.6922;Execução Fiscal;Joinville;06/12/2019;459.597,38;Suspenso;Tributário;aprovado
+377;9822182-89.2023.4.13.6776;Consumidor;Porto Alegre;06/01/2017;13.431,14;Arquivado;Consumidor;aprovado
+379;2866974-42.2024.8.05.2657;RT;São Paulo;29/06/2015;384.809,24;Ativo;Trabalhista;aprovado
+380;2207395-25.2015.8.25.4147;Trabalhista - Reclamatória;Porto Alegre;26/04/2016;249.316,18;Arquivado;Trabalhista;aprovado
+381;3638539-75.2022.5.14.7240;trabalhista reclamatoria;Joinville;01/09/2017;300.450,95;Ativo;Trabalhista;aprovado
+383;9981923-73.2023.4.15.9486;CDC;Florianópolis;08/11/2021;47.470,02;Ativo;Consumidor;aprovado
+384;7898995-17.2016.8.09.5394;INSS;Joinville;14/04/2018;105.712,84;Ativo;Previdenciário;aprovado
+385;4818203-54.2024.5.09.8609;CDC;São Paulo;04/06/2020;307.530,70;Arquivado;Consumidor;aprovado
+386;4873580-24.2015.4.01.7617;Reclamação Trab.;Belo Horizonte;12/12/2022;424.186,82;Suspenso;Trabalhista;aprovado
+387;3375360-88.2019.5.26.1112;Execução Fiscal;Curitiba;16/02/2015;253.838,12;Ativo;Tributário;aprovado
+388;6644605-92.2024.8.01.2878;Civel;Curitiba;30/10/2018;417.078,82;Arquivado;Cível;aprovado
+389;2606949-80.2022.8.11.7578;INSS;Belo Horizonte;26/05/2020;28.955,12;Suspenso;Previdenciário;aprovado
+390;5932348-08.2017.5.27.0511;Consumidor;Porto Alegre;19/12/2023;313.628,91;Ativo;Consumidor;aprovado
+391;0530633-34.2021.4.16.3894;CDC;Porto Alegre;17/12/2022;414.899,28;Ativo;Consumidor;aprovado
+392;3390648-11.2022.8.01.7908;RT;São Paulo;21/09/2023;170.717,84;Arquivado;Trabalhista;aprovado
+393;0613249-58.2021.8.17.1898;Trabalhista - Reclamatória;Curitiba;20/04/2017;466.236,33;Suspenso;Trabalhista;aprovado
+394;9689846-97.2019.8.07.5258;Civel;São Paulo;03/04/2015;143.997,12;Suspenso;Cível;aprovado
+395;4590865-14.2015.8.18.8423;Reclamação Trab.;São Paulo;07/10/2016;271.721,83;Suspenso;Trabalhista;aprovado
+396;4107483-21.2016.5.20.5550;Ambiental;Florianópolis;09/06/2021;65.906,93;Arquivado;Ambiental;aprovado
+397;1444846-54.2021.4.23.9767;Ambiental;Joinville;09/08/2015;178.456,53;Ativo;Ambiental;aprovado
+399;5448586-58.2022.4.03.7788;Reclamação Trab.;Curitiba;05/11/2023;239.847,39;Ativo;Trabalhista;aprovado
+400;1794848-41.2023.8.03.4950;Ambiental;Porto Alegre;20/07/2019;295.677,44;Ativo;Ambiental;aprovado

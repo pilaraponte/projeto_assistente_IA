@@ -1,0 +1,52 @@
+﻿ID_PROCESSO;COLUNA;VALOR;MOTIVO
+34;(linha inteira);;linha repetida
+175;(linha inteira);;linha repetida
+107;(linha inteira);;linha repetida
+356;(linha inteira);;linha repetida
+303;(linha inteira);;linha repetida
+1;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+20;NUMERO_PROCESSO;10845;número fora do padrão CNJ
+21;NUMERO_PROCESSO;;número do processo vazio
+29;NUMERO_PROCESSO;78293;número fora do padrão CNJ
+47;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+80;NUMERO_PROCESSO;;número do processo vazio
+87;NUMERO_PROCESSO;;número do processo vazio
+88;DATA_DISTRIBUICAO;;data de distribuição vazia
+89;NUMERO_PROCESSO;10793;número fora do padrão CNJ
+94;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+96;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+108;NUMERO_PROCESSO;;número do processo vazio
+132;NUMERO_PROCESSO;5200;número fora do padrão CNJ
+143;VALOR_CAUSA;a definir;valor da causa fora do formato 1.234,56
+145;NUMERO_PROCESSO;;número do processo vazio
+163;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+171;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+180;VALOR_CAUSA;R$ 1000;valor da causa fora do formato 1.234,56
+198;NUMERO_PROCESSO;;número do processo vazio
+204;NUMERO_PROCESSO;;número do processo vazio
+207;VALOR_CAUSA;-350,00;valor da causa negativo
+209;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+213;NUMERO_PROCESSO;;número do processo vazio
+226;NUMERO_PROCESSO;7462;número fora do padrão CNJ
+227;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+231;NUMERO_PROCESSO;57538;número fora do padrão CNJ
+234;DATA_DISTRIBUICAO;;data de distribuição vazia
+257;NUMERO_PROCESSO;;número do processo vazio
+264;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+268;NUMERO_PROCESSO;;número do processo vazio
+270;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+288;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+293;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+303;NUMERO_PROCESSO;;número do processo vazio
+308;DATA_DISTRIBUICAO;;data de distribuição vazia
+313;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+318;VALOR_CAUSA;R$ 1000;valor da causa fora do formato 1.234,56
+334;NUMERO_PROCESSO;;número do processo vazio
+339;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+342;NUMERO_PROCESSO;;número do processo vazio
+343;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+354;NUMERO_PROCESSO;;número do processo vazio
+355;DATA_DISTRIBUICAO;;data de distribuição vazia
+357;DATA_DISTRIBUICAO;31/02/2021;data inexistente ou fora do formato dd/mm/aaaa
+378;DATA_DISTRIBUICAO;15/03/2031;data no futuro
+382;VALOR_CAUSA;R$ 1000;valor da causa fora do formato 1.234,56
