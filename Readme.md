@@ -156,7 +156,7 @@ A escolha do problema vem da minha experiência tratando planilhas de importaç�
 e as decisões de tratamento e a leitura dos resultados são minhas.
 
 A base técnica vem do que estou estudando agora. Faço o Carreira Tech, na Trilha de Análise de
-Dados da SC TECH, onde aprendi a estrutura que usei aqui: diagnosticar a base antes de mexer,
+Dados da SC TEC, onde aprendi a estrutura que usei aqui: diagnosticar a base antes de mexer,
 justificar cada decisão de limpeza, criar funções e conferir o antes e depois.
 
 A estrutura em sprints e o formato deste README seguem o meu
