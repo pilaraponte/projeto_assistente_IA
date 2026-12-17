@@ -1,4 +1,4 @@
-# Assistente de Migração com IA: Projuris X -> Projuris Y
+# Pré-validação de migração assistida por IA: Projuris X -> Projuris Y
 
 **Autora:** Maria Pilar Aponte
 
@@ -39,7 +39,7 @@ A planilha foi criada com problemas de propósito, imitando o que aparece numa m
 ## 3. Estrutura do repositório
 
 ```
-projeto_assistente_IA/
+projeto_case_tecnico_IA/
 ├── dados/
 │   └── cliente_a_processos.csv        # planilha exportada do Projuris X (entrada)
 └── saida/
@@ -60,8 +60,8 @@ projeto_assistente_IA/
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/pilaraponte/projeto_assistente_IA.git
-   cd projeto_assistente_IA
+   git clone https://github.com/pilaraponte/projeto_case_tecnico_IA.git
+   cd projeto_case_tecnico_IA/
    ```
 2. Crie o ambiente e instale as dependências (Windows/PowerShell):
    ```powershell
