@@ -43,7 +43,7 @@ projeto_case_tecnico_IA/
 ├── dados/
 │   └── cliente_a_processos.csv        # planilha exportada do Projuris X (entrada)
 ├── saida/
-|   └── carga_projuris_y.csv           # processos prontos para carga
+|   ├── carga_projuris_y.csv           # processos prontos para carga
 |   ├── rejeitados_devolver_cliente.csv # problemas para o cliente corrigir na origem
 |   ├── lacunas_funcionais.csv         # processos sem área equivalente no Projuris Y
 |   └── depara_area.csv                # De-Para aprovado, com método e confiança
