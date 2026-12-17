@@ -42,11 +42,11 @@ A planilha foi criada com problemas de propósito, imitando o que aparece numa m
 projeto_case_tecnico_IA/
 ├── dados/
 │   └── cliente_a_processos.csv        # planilha exportada do Projuris X (entrada)
-└── saida/
-    ├── carga_projuris_y.csv           # processos prontos para carga
-    ├── rejeitados_devolver_cliente.csv # problemas para o cliente corrigir na origem
-    ├── lacunas_funcionais.csv         # processos sem área equivalente no Projuris Y
-    └── depara_area.csv                # De-Para aprovado, com método e confiança
+├── saida/
+|   └── carga_projuris_y.csv           # processos prontos para carga
+|   ├── rejeitados_devolver_cliente.csv # problemas para o cliente corrigir na origem
+|   ├── lacunas_funcionais.csv         # processos sem área equivalente no Projuris Y
+|   └── depara_area.csv                # De-Para aprovado, com método e confiança
 ├── grafico_problemas.png              # gráfico gerado na Sprint 4
 ├── migracao_projuris.ipynb            # notebook com todo o processo
 ├── Readme.md
@@ -57,7 +57,6 @@ projeto_case_tecnico_IA/
 ---
 
 ## 4. Como executar
-
 1. Clone o repositório:
    ```bash
    git clone https://github.com/pilaraponte/projeto_case_tecnico_IA.git
@@ -155,7 +154,7 @@ Usei o Claude como apoio.
 A escolha do problema vem da minha experiência tratando planilhas de importação de clientes,
 e as decisões de tratamento e a leitura dos resultados são minhas.
 
-A base técnica vem do que estou estudando agora. Faço o Carreira Tech, na Trilha de Análise de
+A base técnica vem do que estou estudando agora. Faço o Carreira Tec, na Trilha de Análise de
 Dados da SC TEC, onde aprendi a estrutura que usei aqui: diagnosticar a base antes de mexer,
 justificar cada decisão de limpeza, criar funções e conferir o antes e depois.
 
